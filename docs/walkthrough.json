@@ -9,7 +9,7 @@
   ],
   [
    "Step 1: Add the listener tag",
-   "<ol><li><a class=\"uft-download\" href=\"https://iyrexmedia.com/wp-content/uploads/gtm-form-listeners/wpforms-form-tracker-v3.3.0.gtm.txt\" download>Download the GTM tag</a>, or get it from <a href=\"https://github.com/Iyke76/wpforms-gtm-form-tracker\" target=\"_blank\" rel=\"noopener\">GitHub</a>.</li><li>Create a <strong>Custom HTML</strong> (the GTM option for pasting in a script) tag and paste it. The wrapper and config are included.</li><li>Fire it on <strong>All Pages</strong>, so it can also finish the job on a thank-you page.</li></ol>[[img:wpf-listener-tag|The tag on the client's container, which runs an earlier v3 build. The download is v3.3.0.]]<p>The defaults are safe to leave. Set <code>debug: true</code> only while testing. If the site runs another form tool too, use the <a href=\"https://iyrexmedia.com/universal-gtm-form-tracking-listener/\">universal listener</a> instead, and never both.</p>"
+   "<ol><li><a class=\"uft-download\" href=\"https://iyrexmedia.com/wp-content/uploads/gtm-form-listeners/wpforms-form-tracker-v3.3.0.gtm.txt\" download>Download the GTM tag</a>, or get it from <a href=\"https://github.com/Iyke76/wpforms-gtm-form-tracker\" target=\"_blank\" rel=\"noopener\">GitHub</a>.</li><li>Create a <strong>Custom HTML</strong> (the GTM option for pasting in a script) tag and paste it. The wrapper and config are included.</li><li>Fire it on <strong>All Pages</strong>, so it can also finish the job on a thank-you page.</li></ol>[[img:wpf-listener-tag|The tag on the client's container, which runs an earlier v3 build. The download is v3.5.0.]]<p>The defaults are safe to leave. Set <code>debug: true</code> only while testing. If the site runs another form tool too, use the <a href=\"https://iyrexmedia.com/universal-gtm-form-tracking-listener/\">universal listener</a> instead, and never both.</p>"
   ],
   [
    "Step 2: Create the trigger",
@@ -17,7 +17,7 @@
   ],
   [
    "Step 3: Send it to GA4 and Google Ads",
-   "<p>Create a <strong>GA4 Event</strong> tag on the trigger, with <code>form_id</code>, <code>form_cta</code> and <code>form_platform</code> as parameters. Keep the <code>ec_*</code> contact fields out of it, because GA4's terms prohibit personal data.</p><p>Then add a <strong>Google Ads Conversion Tracking</strong> tag on the same trigger, with a Conversion Linker on all pages.</p>[[img:wpf-gads-tag|The website lead conversion. Label hidden.]]<p><strong>Want these in reports?</strong> GA4 won't show them until you register each one as a custom dimension. <a href=\"https://iyrexmedia.com/gravity-forms-gtm-tracking/#ga4-dimensions\">Here's how</a>.</p>"
+   "<p>Create a <strong>GA4 Event</strong> tag on the trigger, with <code>form_id</code>, <code>form_name</code> and <code>form_cta</code> as parameters. Keep the <code>ec_*</code> contact fields out of it, because GA4's terms prohibit personal data.</p><p>Then add a <strong>Google Ads Conversion Tracking</strong> tag on the same trigger, with a Conversion Linker on all pages.</p>[[img:wpf-gads-tag|The website lead conversion. Label hidden.]]<p><strong>Want these in reports?</strong> GA4 won't show them until you register each one as a custom dimension. <a href=\"https://iyrexmedia.com/gravity-forms-gtm-tracking/#ga4-dimensions\">Here's how</a>.</p>"
   ],
   [
    "Step 4: Map the contact fields",
@@ -29,7 +29,7 @@
   ],
   [
    "What to know",
-   "<ul><li>The client's container runs an earlier v3 build, and I didn't place a new test lead for this post. Test v3.3.0 on your own forms.</li><li>Without jQuery on the page, AJAX success relies on the confirmation container appearing.</li><li>A redirect to another domain can't use the saved data.</li><li>Bot or spam submissions that pass WPForms' validation still count.</li></ul><p>It's free, MIT licensed and <a href=\"https://github.com/Iyke76/wpforms-gtm-form-tracker\" target=\"_blank\" rel=\"noopener\">on GitHub</a>.</p>"
+   "<ul><li>The client's container runs an earlier v3 build, and I didn't place a new test lead for this post. Test v3.5.0 on your own forms.</li><li>Without jQuery on the page, AJAX success relies on the confirmation container appearing.</li><li>A redirect to another domain can't use the saved data.</li><li>Bot or spam submissions that pass WPForms' validation still count.</li></ul><p>It's free, MIT licensed and <a href=\"https://github.com/Iyke76/wpforms-gtm-form-tracker\" target=\"_blank\" rel=\"noopener\">on GitHub</a>.</p>"
   ],
   [
    "Frequently asked questions",
