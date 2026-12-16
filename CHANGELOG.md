@@ -1,5 +1,10 @@
 # Changelog
 
+## 3.5.1 (2026-12-16)
+
+- \* A text field whose label doesn't look like a name is no longer joined into `ec_name`. With the Name field in First/Last format, a field such as Roof Type was added to the name ("Jane Doe Shingle"). Name-like labels (Name, First, Last, Homeowner, Applicant, Contact Person) still count as the name. Email, phone and zip are still found by value first, and fields with no label behave exactly as before.
+- `wpforms-gtm-container.json` updated to 3.5.1.
+
 ## 3.5.0 (2026-12-12)
 
 Goes straight from 3.3.0 to 3.5.0: the v3.4.0 privacy and data-minimisation update plus form abandonment. Every change is config-controlled: `payload: 'full'` + `failedPayload: 'full'` + `piiMode: 'plain'` + `trackAbandon: false` reproduce the v3.3.0 payload apart from the fixes marked *.

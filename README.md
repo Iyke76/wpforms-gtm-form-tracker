@@ -264,6 +264,7 @@ Returns version, consent state, forms attached, the last event, the active confi
 
 ## Known limitations
 
+- Contact fields: a text field whose label doesn't look like a name (Roof Type, Project Location) is kept out of `ec_name`. A text field with no label is still treated as part of the name, so give every field a label.
 - Without jQuery, AJAX success relies on the confirmation container render.
 - Cross-domain redirects cannot use same-domain recall.
 - Inferred successes (`form_removed`, `pagehide`) are on by default. Set `strictSuccess: true` to drop them.
@@ -273,7 +274,7 @@ Returns version, consent state, forms attached, the last event, the active confi
 
 ## Version
 
-Current version: `3.5.0`. See `CHANGELOG.md`.
+Current version: `3.5.1`. See `CHANGELOG.md`.
 
 ## License
 
